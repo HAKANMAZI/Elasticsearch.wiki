@@ -1,1 +1,1 @@
-# Elasticsearch support operating systems https://www.elastic.co/support/matrix
+Elasticsearch support operating systems https://www.elastic.co/support/matrix
